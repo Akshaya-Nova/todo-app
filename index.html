@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>To-Do List</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <main class="app">
@@ -15,10 +16,19 @@
       <button type="submit">Add</button>
     </form>
 
-    <ul id="task-list"></ul>
-    <p id="empty-msg">No tasks yet. Add one above.</p>
-  </main>
+    <div class="filters" id="filters">
+      <button type="button" data-filter="all" class="active">All</button>
+      <button type="button" data-filter="active">Active</button>
+      <button type="button" data-filter="done">Done</button>
+    </div>
 
-  <script src="script.js"></script>
+    <ul id="task-list"></ul>
+    <p id="empty-msg">No tasks to show.</p>
+
+    <div class="footer-row">
+      <p id="count">0 left</p>
+      <button type="button" id="clear-done" class="secondary">Clear completed</button>
+    </div>
+  </main>
 </body>
 </html>

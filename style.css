@@ -55,6 +55,19 @@ button.delete { background: #c0392b; padding: 0.4rem 0.75rem; }
 
 #empty-msg { text-align: center; color: #6b7c8f; }
 
+.filters { display: flex; gap: 0.5rem; margin-top: 1rem; }
+.filters button { background: #e5edf5; color: var(--ink); padding: 0.4rem 0.9rem; }
+.filters button.active { background: var(--brand); color: #fff; }
+
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+#count { margin: 0; color: #6b7c8f; }
+button.secondary { background: transparent; color: var(--brand); padding: 0.4rem 0.5rem; }
+
 :focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
 
 @media (max-width: 600px) {
